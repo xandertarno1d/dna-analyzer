@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.env
+
+# Cache files (regenerated automatically)
+cache/
+*.pkl
+
+# Output files (generated reports)
+output/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# User's DNA data (never commit!)
+*.vcf
+*.vcf.gz
+*.fastq
+*.fastq.gz
+*.bam
+*.sam
+
+# Personal AI context files (keep local)
+CLAUDE.md
+agent.md
